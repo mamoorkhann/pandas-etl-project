@@ -1,0 +1,16 @@
+{
+  "run_time": "2026-12-22T01:56:23",
+  "source": "Inside Airbnb, Bangkok",
+  "currency": "THB",
+  "listings_rows_before": 30922,
+  "listings_rows_after": 30922,
+  "listings_columns_before": 90,
+  "listings_columns_after": 41,
+  "reviews_rows": 721646,
+  "empty_columns_dropped": 15,
+  "duplicates_removed": 0,
+  "price_outliers_flagged": 61,
+  "outlier_limit_thb": 50000,
+  "listings_with_reviews": 20950,
+  "checks_passed": true
+}
